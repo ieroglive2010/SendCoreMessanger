@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "206407361093",
+    "project_id": "sendcore-b6dbb",
+    "storage_bucket": "sendcore-b6dbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206407361093:android:ffb5299c05d151faa6b92c",
+        "android_client_info": {
+          "package_name": "com.ieroglive.sendcore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVBOrDcNbOJNVt4ac9B5QISdCho1Niur0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
